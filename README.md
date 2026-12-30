@@ -22,7 +22,7 @@ I'm a **Data Analyst** experienced in business and operational analytics, focuse
 
 ## 💼 Corporate Foundation (Overall 13+ years,  7+ Years of Data Analytical Experience | Domain expertise in HR, Finance , Mortgage & Immigration)
 
-Overall 10+ Years of diverse domain experince in IT sector. My extensive corporate experience provides a strong analytical and domain-specific foundation crucial for Data Analytics applications:
+Overall a Decade of diverse domain experince in IT sector. My extensive corporate experience provides a strong analytical and domain-specific foundation crucial for Data Analytics applications:
 
 * 🌍 **Business Immigration (Fragomen):** Business Data Analysis - 5 years
 * 🧩 **HR (Wipro):** Applying HR analytics  -  2 years ;  HR F&F , Payroll, Finance & Analytics - 3 Years.
