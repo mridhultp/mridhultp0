@@ -6,7 +6,7 @@
   <img src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" width="290" />
 </p>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&pause=1000&color=0D47A1&center=false&vCenter=true&width=500&lines=%E2%9C%A6+Mridhul+T+P%3A+BI+Analyst" alt="Typing Text Effect" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&pause=1000&color=0D47A1&center=false&vCenter=true&width=500&lines=%E2%9C%A6+Mridhul+T+P%3A+Business+Data+Analyst" alt="Typing Text Effect" />
 
 
 
@@ -14,7 +14,7 @@
 
 ## Hey Welcome to my Github Account,
 
-I'm a **Data Analyst** experienced in business and operational analytics, focused on transforming data into actionable insights. Passionate about solving business problems through analytics, reporting, and visualization, while continuously upskilling in Reporting, advanced analytics , Data Engineering and Data Science to deliver smarter data solutions.
+I'm a **Business Data Analyst** experienced in business and operational analytics, focused on transforming data into actionable insights. Passionate about solving business problems through analytics, reporting, and visualization, while continuously upskilling in Reporting, advanced analytics , Data Engineering and Data Science to deliver smarter data solutions.
 
 
 <div style="height:3px;background:linear-gradient(90deg, #6A0DAD, #4A00B3, #00A6A6);margin:25px 0;border-radius:4px;"></div>
